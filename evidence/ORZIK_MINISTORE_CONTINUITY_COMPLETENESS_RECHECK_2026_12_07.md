@@ -2,7 +2,7 @@
 This supplements [A-to-Z ledger](ORZIK_MINISTORE_A_TO_Z_CONTINUITY_2026_12_07.md), not a new implementation approval. The current chat was reviewed against the saved ledger and accessible local source inventory. Earlier portions are available as continuity summaries, not verbatim transcript. No claim of 100% message-level coverage.
 
 ## Confirmed gaps in previous GitHub handoff
-- Referenced source manifest did not exist (GitHub returned 404). Now created as [verified file/hash manifest](ORZIK_MINISTORE_SOURCE_MANIFEST_2026_12_07.md). All six available audit ZIP copies passed CRC; latest MiniStore 1411 entries / 1349 files; latest theme 219 files / 53 JPEGs.
+- Referenced source manifest did not exist (GitHub returned 404). Now created as [verified file/hash manifest](ORZIK_MINISTORE_SOURCE_MANIFEST_2026_12_07.md). All seven available audit ZIP copies passed CRC; latest MiniStore 1411 entries / 1349 files; latest theme 219 files / 53 JPEGs.
 - Root README / START_HERE / CURRENT_STATE / NEW_CHAT_BOOTSTRAP previously pointed to historical November workstreams only. Add dedicated MiniStore routing without changing historical release gates.
 - Old V0.1 draft contains superseded design proposals; must explicitly reconcile rather than blindly implement. Reopen original V0.1 and C1/TM-A3 cart source in this check. Private audit content stays private.
 
