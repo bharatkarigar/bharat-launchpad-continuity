@@ -1,5 +1,10 @@
 # Bharat Launchpad — Canonical Continuity Hub
 
+## 7 Dec 2026 — MiniStore redesign / premium homepage themes (separate active design track)
+
+**If continuing MiniStore, read [MiniStore new-chat handoff](ORZIK_MINISTORE_NEW_CHAT_HANDOFF_2026_12_07.md) first**, then [A-to-Z decision ledger](evidence/ORZIK_MINISTORE_A_TO_Z_CONTINUITY_2026_12_07.md), [completeness recheck and supersession ledger](evidence/ORZIK_MINISTORE_CONTINUITY_COMPLETENESS_RECHECK_2026_12_07.md), and [verified original-source manifest](evidence/ORZIK_MINISTORE_SOURCE_MANIFEST_2026_12_07.md). Current checkpoint: ÉLAN Cinematic Luxury V2 delivered, Founder feedback pending, only theme 01 iteration active; theme 02/03 on hold until first theme approval. All three earlier Work Mode themes rejected. No SaaS implementation/release approved. Public documentation only; original private audit/HTML/media and exact full transcript not stored in this repo. This design track does not change the historical Pre-P3, Shopify or Wix engineering/release gates below.
+
+
 **Purpose:** Preserve Founder-approved decisions, rationale, audited evidence, executable scope, and the exact latest engineering/review gate across ChatGPT conversations. This repository is **documentation only**: it is not the SaaS application repository.
 
 ## Start here
