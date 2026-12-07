@@ -1,5 +1,10 @@
 # New chat — Paste this in the Bharat Launchpad Project
 
+## 7 Dec 2026 — MiniStore redesign / premium homepage themes (separate active design track)
+
+**If continuing MiniStore, read [MiniStore new-chat handoff](ORZIK_MINISTORE_NEW_CHAT_HANDOFF_2026_12_07.md) first**, then [A-to-Z decision ledger](evidence/ORZIK_MINISTORE_A_TO_Z_CONTINUITY_2026_12_07.md), [completeness recheck and supersession ledger](evidence/ORZIK_MINISTORE_CONTINUITY_COMPLETENESS_RECHECK_2026_12_07.md), and [verified original-source manifest](evidence/ORZIK_MINISTORE_SOURCE_MANIFEST_2026_12_07.md). Current checkpoint: ÉLAN Cinematic Luxury V2 delivered, Founder feedback pending, only theme 01 iteration active; theme 02/03 on hold until first theme approval. All three earlier Work Mode themes rejected. No SaaS implementation/release approved. Public documentation only; original private audit/HTML/media and exact full transcript not stored in this repo. This design track does not change the historical Pre-P3, Shopify or Wix engineering/release gates below.
+
+
 > **NEWER ORZIK SHOPIFY WORKSTREAM — 23 Nov 2026:** For the user's current **Orzik Shopify Public App Stage2** continuation, the original Pre-P3 prompt below is HISTORICAL and must not determine the next action. Instead read [ORZIK_NEW_CHAT_HANDOFF.md](ORZIK_NEW_CHAT_HANDOFF.md), [ORZIK_CURRENT_GATE_2026_11_23.md](ORZIK_CURRENT_GATE_2026_11_23.md), [full Orzik chronology](evidence/ORZIK_SHOPIFY_A_TO_Z_CONTINUITY_2026_11_23.md), and [Orzik Founder decisions](ORZIK_FOUNDER_DECISIONS.md). Stage1 closed DARK; S2-A Codex approved; S2-A2 local pending; Shopify S2-2 HOLD; 114-IP ASN mapping pending and # New chat — Paste this in the Bharat Launchpad Project
 00/month static IP option rejected. Preserve the below Pre-P3 context for that separate track. No deploys/install/flags/migrations authorized through continuity docs.
 
