@@ -2,7 +2,7 @@
 
 Continue the separate Orzik native MiniStore redesign workstream, not historical Pre-P3 or Shopify release execution.
 
-1. Read [detailed A-to-Z continuity](evidence/ORZIK_MINISTORE_A_TO_Z_CONTINUITY_2026_12_07.md) in full, [source manifest](evidence/ORZIK_MINISTORE_SOURCE_MANIFEST_2026_12_07.md), and [OPERATING_RULES](OPERATING_RULES.md).
+1. Read [detailed A-to-Z continuity](evidence/ORZIK_MINISTORE_A_TO_Z_CONTINUITY_2026_12_07.md) in full, [source manifest](evidence/ORZIK_MINISTORE_SOURCE_MANIFEST_2026_12_07.md), [completeness recheck and supersession ledger](evidence/ORZIK_MINISTORE_CONTINUITY_COMPLETENESS_RECHECK_2026_12_07.md) (mandatory; newer decisions override V0.1), and [OPERATING_RULES](OPERATING_RULES.md).
 2. Obtain the private original artifacts from Founder or project attachments using exact names/hashes in the manifest. Read the latest MiniStore X-Ray (1,411 archive entries), implementation draft V0.1, theme X-Ray (219 entries), original Ask AI demo and current ÉLAN V2. Read relevant complete sources before technical decisions. Do not claim the public repo contains the raw artifacts or full verbatim transcript.
 3. Current checkpoint: ÉLAN Cinematic Luxury V2 delivered, awaiting Founder feedback, NOT locked. Only refine theme 01; do not start theme 02/03 until 01 approved. Atelier/Gallery/Provenance rejected. Preserve original Ask AI builder UX and all established enquiry-only decisions. Actual scrolling motion, premium editorial imagery, transitions, speed and mobile UX are priorities. No basic templates.
 4. Do not reopen settled business decisions. UI/UX design delegated to assistant, final theme approval remains Founder. Check exact pending decisions in detailed ledger. Report what is verified, reported, proposed or unknown.
