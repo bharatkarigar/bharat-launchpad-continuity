@@ -1,5 +1,10 @@
 # Bharat Launchpad — CURRENT EXECUTION STATE
 
+## 7 Dec 2026 — MiniStore redesign / premium homepage themes (separate active design track)
+
+**If continuing MiniStore, read [MiniStore new-chat handoff](ORZIK_MINISTORE_NEW_CHAT_HANDOFF_2026_12_07.md) first**, then [A-to-Z decision ledger](evidence/ORZIK_MINISTORE_A_TO_Z_CONTINUITY_2026_12_07.md), [completeness recheck and supersession ledger](evidence/ORZIK_MINISTORE_CONTINUITY_COMPLETENESS_RECHECK_2026_12_07.md), and [verified original-source manifest](evidence/ORZIK_MINISTORE_SOURCE_MANIFEST_2026_12_07.md). Current checkpoint: ÉLAN Cinematic Luxury V2 delivered, Founder feedback pending, only theme 01 iteration active; theme 02/03 on hold until first theme approval. All three earlier Work Mode themes rejected. No SaaS implementation/release approved. Public documentation only; original private audit/HTML/media and exact full transcript not stored in this repo. This design track does not change the historical Pre-P3, Shopify or Wix engineering/release gates below.
+
+
 ## 23 NOV 2026 — NEWER ORZIK SHOPIFY STATUS (separate from the historical Pre-P3 snapshot)
 
 **The Pre-P3 text below is a 16 Nov historical checkpoint, NOT the current Orzik Shopify release state.** Orzik Shopify Stage1 is CLOSED controlled dark in production: code e6e05f99e46872debfbab254ffb31d3fa6c73fa5 (Vercel dpl_2pmJ3bgTn1GXwnoXjqpoeT3yGFuU READY); signed DB prefix 95/95 applying 480/481/483/484, migration 482 deferred. Stage2: S2-A local d48a2d8cc1092077f320d707de8a0d6a90a61620 independent Codex APPROVED, not pushed; S2-1 Shopify CLI read-only identity PASS; S2-A2 local builder in progress; S2-2 Shopify config deploy HOLD; 114 Supabase source IPs sampled but origin ASNs unverified. Founder forbids # Bharat Launchpad — CURRENT EXECUTION STATE
