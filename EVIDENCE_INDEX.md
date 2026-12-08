@@ -1,5 +1,10 @@
 # Evidence and document map — V10.4
 
+## 8 Dec 2026 — MiniStore Founder decisions through Q48 (LATEST native MiniStore planning gate)
+
+**Start here for MiniStore:** [current handoff](ORZIK_MINISTORE_NEW_CHAT_HANDOFF_2026_12_08.md) → [consolidated Founder decision register](ORZIK_MINISTORE_FOUNDER_DECISIONS_2026_12_08.md) → earlier detailed A-to-Z ledger, completeness recheck, and private source manifest linked therein. Three base themes LOCKED: Quiet Luxury V5, original Minimal and original Heritage. Q27–48 resolved (Q30 conditional on low complexity; Q31 deferred until MiniStore deployment; Q32 AI grouping current scope; Q35/Q38/Q41 rejected; Q48 skipped). Next gate: reconcile existing architecture and original private X-Ray/V0.1 into final implementation plan for Founder approval. **No implementation or deployment authorized.** All earlier MiniStore checkpoint statements below (including V2 awaiting approval and theme 02/03 hold) are historical and superseded by the new register. Other engineering/release workstreams unchanged. Public docs only, private raw artifacts and complete transcript not uploaded.
+
+
 ## 7 Dec 2026 — MiniStore redesign / premium homepage themes (separate active design track)
 
 **If continuing MiniStore, read [MiniStore new-chat handoff](ORZIK_MINISTORE_NEW_CHAT_HANDOFF_2026_12_07.md) first**, then [A-to-Z decision ledger](evidence/ORZIK_MINISTORE_A_TO_Z_CONTINUITY_2026_12_07.md), [completeness recheck and supersession ledger](evidence/ORZIK_MINISTORE_CONTINUITY_COMPLETENESS_RECHECK_2026_12_07.md), and [verified original-source manifest](evidence/ORZIK_MINISTORE_SOURCE_MANIFEST_2026_12_07.md). Current checkpoint: ÉLAN Cinematic Luxury V2 delivered, Founder feedback pending, only theme 01 iteration active; theme 02/03 on hold until first theme approval. All three earlier Work Mode themes rejected. No SaaS implementation/release approved. Public documentation only; original private audit/HTML/media and exact full transcript not stored in this repo. This design track does not change the historical Pre-P3, Shopify or Wix engineering/release gates below.
