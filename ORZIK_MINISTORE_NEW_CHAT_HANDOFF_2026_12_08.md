@@ -1,0 +1,21 @@
+# START HERE — Orzik MiniStore, 8 Dec 2026 (after Q48)
+
+Current gate: **Founder decision consolidation complete enough to proceed to final implementation planning. No implementation or deployment approval.** This is a separate workstream from historical Pre-P3 and Shopify/Wix release gates.
+
+## Mandatory reading order
+1. [Latest consolidated Founder decision register](ORZIK_MINISTORE_FOUNDER_DECISIONS_2026_12_08.md) — controlling requirements through Q48, theme lock, conditional/deferred/rejected decisions.
+2. [Earlier A-to-Z ledger](evidence/ORZIK_MINISTORE_A_TO_Z_CONTINUITY_2026_12_07.md) in full — earlier design and architecture discussions, original X-Ray findings, UI/UX, theme research history, protected workflows.
+3. [Earlier completeness and supersession ledger](evidence/ORZIK_MINISTORE_CONTINUITY_COMPLETENESS_RECHECK_2026_12_07.md) and [source manifest](evidence/ORZIK_MINISTORE_SOURCE_MANIFEST_2026_12_07.md); **their old theme/pending-decision statuses are superseded by item 1.**
+4. [Operating rules](OPERATING_RULES.md) and relevant canonical V10.4 rules and previous gates. Obtain and read original private MiniStore X-Ray (latest 1411 archive entries), implementation V0.1 discussion draft, theme X-Ray (latest 219 files), original Ask AI builder and latest V5 HTML, as needed. Verify exact source contents before making technical claims. The public repo does not contain private original archives or complete verbatim chat.
+
+## Current decisions that must not be reopened
+- Enquiry-only, no paid checkout/new stock architecture, visual Ready to Ship, guest checkout name/WhatsApp, no public address, OTP only for private history, persistent cart 30 days and abandoned after 2 hours, individual availability status tracking.
+- Locked themes: **Quiet Luxury V5, original Minimal, original Heritage** (from earliest Ask AI demo, not FORMA/VANA). Classic/Collection/Compact product modes independent. No redesign from scratch. Discovery means entire storefront internally; no public Discovery navigation or Single/Multiple labels.
+- Q27–48 exact register: price toggle, basic coupons, consolidated notifications, conditional vendor auto-publish, vendor portal after production deployment, AI grouping in current scope, intelligent lot discovery B, Meesho-inspired reseller sharing, recently viewed, related products, latest-first sorting, product visibility, collection links, reference codes, optional bulk selection, draft/publish, smart infinite scroll, WhatsApp contact. No wishlist, new analytics, watermarking/image restrictions or additional design-level hide/inventory system.
+- Internal dashboard UI/UX delegated; repair existing latency/stuckness and bugs without expanding scope. Use existing engines/contracts wherever feasible. Avoid minor Founder questions; raise material unresolved business conflicts or blockers only.
+
+## Next authorized planning task (not implementation)
+Claude MAIN should reconcile the actual current app code/DB and private X-Ray/plan V0.1 against the latest decision register; maintain requirement-to-change-to-test traceability and protected workflow matrix. Reverify repository/production baseline and current dirty worktree without altering it. Report conditional Q30 feasibility; Q32 explicitly current; Q31 deferred. Separate confirmed facts from reported and inferred evidence. Plan staged testing, independent review and deployment gates, and provide a consolidated final implementation plan for Founder approval. No live messages, production writes, migrations, flag changes, app commits, or deploys authorised here. No claim that approval equals implementation.
+
+## Copyable new-chat prompt
+Read https://github.com/bharatkarigar/bharat-launchpad-continuity/blob/main/ORZIK_MINISTORE_NEW_CHAT_HANDOFF_2026_12_08.md and all linked MiniStore context. Resume after Q48 Founder decision consolidation. Use the latest register as controlling requirements, preserve all prior decisions and unrelated release gates, reconcile original private X-Ray and V0.1 against current actual architecture, identify real blockers, and prepare final implementation planning. Do not start coding or deployment without my approval. Tell me if original evidence is missing; don't claim access to the full chat or source archives when unavailable.
